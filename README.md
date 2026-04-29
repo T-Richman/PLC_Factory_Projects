@@ -1,3 +1,10 @@
+The first 5 projects 1A, 1B, 2, 3, and 4 were initial training to understand PLC ladder logic and HMI utilization.
+
+-Project 8: A ladder logic program which uses two networks, each containing an
+input button, 4 LEDs, and a timer. The first network takes the first input and causes the first 4
+LEDs to blink at the same time every second, and the second network takes the second input
+and causes the second 4 LEDs to blink in pairs of two at the same time every second. The timers
+are set to count every second, and the GUI is used to represent the networks interacting.
 
 -Project 9A: Represents the process of a packaging assembly line. A sensor and counter is used 
 to count a number of small boxes, where if the sensor counts 3 small boxes, a signal is sent 
